@@ -255,6 +255,7 @@ export const PROJECTS: Project[] = [
     status: 'completed',
     client: 'Soodou Shop',
     repository: 'https://github.com/souleymanetimbidiallo/soodou-shop',
+    demo: 'https://shop.souleymanediallo.dev/',
     description: {
       fr: 'Boutique en ligne de produits high-tech en PHP orienté objet, sans framework : catalogue filtrable, panier, compte client, paiement Stripe et back-office avec statistiques.',
       en: 'Online high-tech store built in object-oriented PHP without a framework: filterable catalogue, cart, customer account, Stripe payment and a back office with sales analytics.',
@@ -357,7 +358,7 @@ export const PROJECTS: Project[] = [
     context: 'personal',
     projectType: 'corporate-website',
     portfolioFilter: 'web',
-    status: 'deployment-preparation',
+    status: 'completed',
     category: { fr: 'Site associatif', en: 'Association website' },
     domains: [{ fr: 'Vie associative', en: 'Community organization' }],
     currentTechnologies: ['symfony', 'php', 'twig', 'bootstrap', 'js'],
@@ -371,6 +372,7 @@ export const PROJECTS: Project[] = [
     featured: false,
     client: 'AG35',
     repository: 'https://github.com/souleymanetimbidiallo/ag35_website',
+    demo: 'https://ag35.souleymanediallo.dev/',
     description: {
       fr: `Site de l’AG35 pour présenter ses actions, son agenda et ses actualités, accompagner les étudiant·es qui arrivent à Rennes et gérer adhésions, dons et bénévolat depuis un espace d’administration.`,
       en: `AG35 website presenting its activities, events and news, helping students who arrive in Rennes, and managing memberships, donations and volunteering from an administration area.`,
