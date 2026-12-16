@@ -159,4 +159,18 @@ export const PROFESSIONAL_EXPERIENCES: ProfessionalExperience[] = [
       },
     ],
   },
+  {
+    id: 'gui-plus',
+    company: 'Gui-Plus',
+    role: { fr: 'Cofondateur et CTO', en: 'Co-founder & CTO' },
+    location: { fr: 'Guinée · Hybride', en: 'Guinea · Hybrid' },
+    startDate: { fr: 'Avr. 2019', en: 'Apr. 2019' },
+    endDate: { fr: 'Aujourd’hui', en: 'Present' },
+    summary: {
+      fr: 'Guiplus SARL, entreprise guinéenne cofondée en 2019 avec mon frère. J’en pilote la partie technique : site web, développement back-end et outils numériques. Je suis aussi co-gérant d’Arsikei, l’agence issue de Guiplus, où je m’occupe surtout de la mobilité internationale (projets d’études et de carrière à l’étranger).',
+      en: 'Guiplus SARL, a Guinean company co-founded in 2019 with my brother. I lead the technical side: website, back-end development and digital tools. I’m also co-manager of Arsikei, the agency that grew out of Guiplus, where I mainly handle international mobility (study and career projects abroad).',
+    },
+    companyImage: 'assets/img/guiplus.png',
+    engagements: [],
+  },
 ];

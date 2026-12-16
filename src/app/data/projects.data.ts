@@ -1005,15 +1005,15 @@ export const PROJECTS: Project[] = [
     demos: [
       {
         label: { fr: 'CEE 2026', en: 'CEE 2026' },
-        url: 'https://gn-cee-2026.streamlit.app/',
+        url: 'https://exams.souleymanediallo.dev/cee/',
       },
       {
         label: { fr: 'BEPC 2026', en: 'BEPC 2026' },
-        url: 'https://gn-bepc-2026.streamlit.app/',
+        url: 'https://exams.souleymanediallo.dev/bepc/',
       },
       {
         label: { fr: 'BAC 2026', en: 'BAC 2026' },
-        url: 'https://gn-bac-2026.streamlit.app/',
+        url: 'https://exams.souleymanediallo.dev/bac/',
       },
     ],
     repositories: [
@@ -1081,8 +1081,8 @@ export const PROJECTS: Project[] = [
         en: 'I built one application per examination, all following the same logic: multi-criteria search, rankings, interactive charts and a national view based on the official statistics table. Schools are ranked with a transparent excellence score (Very Good × 5 + Good × 3 + Fairly Good × 1), shown in the application. I do not compute pass rates where the data cannot support them.',
       },
       architecture: {
-        fr: 'Applications Python et Streamlit, déployées sur Streamlit Community Cloud. Les fichiers Excel sources sont convertis une fois en Parquet ou en CSV compressé, puis chargés avec Pandas. L’application CEE, la plus volumineuse avec environ 188 000 lignes, s’appuie sur DuckDB pour ses requêtes et sur Pydeck pour sa carte. Les graphiques sont faits avec Plotly.',
-        en: 'Python and Streamlit applications, deployed on Streamlit Community Cloud. The source Excel files are converted once to Parquet or compressed CSV, then loaded with Pandas. The CEE application, the largest with about 188,000 rows, relies on DuckDB for its queries and on Pydeck for its map. Charts are built with Plotly.',
+        fr: 'Applications Python et Streamlit, conteneurisées avec Docker et auto-hébergées derrière Caddy et un tunnel Cloudflare. Les fichiers Excel sources sont convertis une fois en Parquet ou en CSV compressé, puis chargés avec Pandas. L’application CEE, la plus volumineuse avec environ 188 000 lignes, s’appuie sur DuckDB pour ses requêtes et sur Pydeck pour sa carte. Les graphiques sont faits avec Plotly.',
+        en: 'Python and Streamlit applications, containerized with Docker and self-hosted behind Caddy and a Cloudflare Tunnel. The source Excel files are converted once to Parquet or compressed CSV, then loaded with Pandas. The CEE application, the largest with about 188,000 rows, relies on DuckDB for its queries and on Pydeck for its map. Charts are built with Plotly.',
       },
       outcome: {
         fr: 'Les trois applications sont en ligne et permettent d’explorer plus de 300 000 résultats. Chaque application vérifie automatiquement ses données détaillées par rapport aux totaux officiels. Elle signale aussi les incohérences de la source, comme un total de filles inscrites au BEPC incompatible avec le détail par filière.',
@@ -1342,5 +1342,72 @@ export const PROJECTS: Project[] = [
       'assets/img/projects/tryon-guinee/tissus.webp',
       'assets/img/projects/tryon-guinee/accueil.webp',
     ],
+  },
+  {
+    id: 'isticgpt',
+    slug: 'isticgpt',
+    legacySlugs: [],
+    previousNames: [],
+    title: {
+      fr: 'IsticGPT',
+      en: 'IsticGPT',
+    },
+    coverImage: 'assets/img/projects/isticgpt/exercice-sql.webp',
+    date: '2023-05',
+    context: 'academic',
+    projectType: 'ai-application',
+    portfolioFilter: 'web',
+    status: 'completed',
+    category: { fr: 'IA et éducation', en: 'AI in education' },
+    domains: [{ fr: 'Éducation', en: 'Education' }],
+    currentTechnologies: ['java', 'spring-boot', 'angular', 'typescript', 'openai-api'],
+    plannedTechnologies: [],
+    capabilities: [
+      { fr: 'Modules de cours', en: 'Course modules' },
+      { fr: 'Exercices guidés', en: 'Guided exercises' },
+      { fr: 'Assistant IA (questions, indices, réponses)', en: 'AI assistant (questions, hints, answers)' },
+    ],
+    featured: false,
+    client: 'Université de Rennes (ISTIC)',
+    description: {
+      fr: `Projet universitaire sur l’usage de l’intelligence artificielle dans l’enseignement, pour accompagner enseignants et étudiants dans l’apprentissage. L’objectif : mieux suivre les étudiants, adapter les contenus à leurs besoins et proposer des outils d’assistance intelligents. Le code est resté sur le GitLab de l’université et n’est pas public.`,
+      en: `Academic project on the use of artificial intelligence in education, supporting both teachers and students in the learning process. The goal: improve student monitoring, adapt content to individual learning needs and provide intelligent assistance tools. The code stayed on the university’s GitLab and is not public.`,
+    },
+    cardSummary: {
+      fr: 'Plateforme d’apprentissage Spring Boot / Angular avec un assistant basé sur l’API OpenAI qui génère des questions, des indices et des réponses.',
+      en: 'Spring Boot / Angular learning platform with an OpenAI API-powered assistant that generates questions, hints and answers.',
+    },
+    role: {
+      fr: 'Développeur full-stack, en équipe',
+      en: 'Full-stack developer, team project',
+    },
+    highlights: [
+      {
+        fr: 'Tableau de bord par modules : bases de données, algorithmique, développement web, intelligence artificielle.',
+        en: 'Module dashboard: databases, algorithms, web development, artificial intelligence.',
+      },
+      {
+        fr: 'Exercices guidés, par exemple des requêtes SQL sur un schéma donné, avec un énoncé question par question.',
+        en: 'Guided exercises, such as SQL queries on a given schema, with one question at a time.',
+      },
+      {
+        fr: 'Assistant IA intégré à l’exercice : il génère une question, donne un indice ou propose la réponse.',
+        en: 'AI assistant built into each exercise: it generates a question, gives a hint or suggests the answer.',
+      },
+    ],
+    gallery: [
+      'assets/img/projects/isticgpt/modules.webp',
+      'assets/img/projects/isticgpt/exercice-sql.webp',
+    ],
+    galleryCaptions: {
+      'assets/img/projects/isticgpt/modules.webp': {
+        fr: 'Tableau de bord : les modules de cours disponibles.',
+        en: 'Dashboard: the available course modules.',
+      },
+      'assets/img/projects/isticgpt/exercice-sql.webp': {
+        fr: 'Exercice SQL : l’énoncé à gauche, l’assistant IA à droite (générer une question, donner un indice, donner une réponse).',
+        en: 'SQL exercise: the brief on the left, the AI assistant on the right (generate a question, give a hint, give an answer).',
+      },
+    },
   },
 ];

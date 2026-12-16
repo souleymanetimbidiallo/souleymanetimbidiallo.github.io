@@ -34,6 +34,13 @@ describe('ProjectDetailComponent', () => {
         expect(dialog.open).toBe(false);
     });
 
+    it('shows only month and year for a yyyy-mm date, and the day for a full date', () => {
+        component.project = findProjectBySlug('isticgpt');
+        expect(['May 2023', 'mai 2023']).toContain(component.projectDate);
+        component.project = findProjectBySlug('api-guinea-geo');
+        expect(component.projectDate).toContain('10');
+    });
+
     it('should create', () => {
         expect(component).toBeTruthy();
     });

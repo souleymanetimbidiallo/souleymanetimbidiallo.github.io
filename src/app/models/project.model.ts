@@ -1,7 +1,7 @@
 import { LocalizedText } from './localized-text.model';
 import { TechnologyId } from './technology.model';
 
-export type ProjectContext = 'professional' | 'personal' | 'product' | 'open-source';
+export type ProjectContext = 'professional' | 'personal' | 'product' | 'open-source' | 'academic';
 export type ProjectType =
   | 'enterprise-application'
   | 'saas-platform'
@@ -95,7 +95,7 @@ export interface Project {
   caseStudy?: ProjectCaseSection[];
   proofBlocks?: ProjectProofBlock[];
   editorialCaseStudy?: ProjectEditorialCaseStudy;
-  /** ISO date (yyyy-mm-dd), formatted for the active language in the UI. */
+  /** ISO date (yyyy-mm-dd, or yyyy-mm when only the month is known), formatted for the active language in the UI. */
   date?: string;
   client?: string;
 }

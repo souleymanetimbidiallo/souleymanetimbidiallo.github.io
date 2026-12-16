@@ -43,6 +43,6 @@ describe('HeroComponent', () => {
     it('displays the positioning sentence', () => {
         component.languageService.setLanguage('en');
         fixture.detectChanges();
-        expect(fixture.nativeElement.querySelector('.hero__lead').textContent).toContain('I build web applications, from APIs to user interfaces');
+        expect(fixture.nativeElement.querySelector('.hero__lead').textContent).toContain('5 years of industry experience with Java / Spring / Angular');
     });
 });
