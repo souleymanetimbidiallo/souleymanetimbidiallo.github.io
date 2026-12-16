@@ -47,3 +47,4 @@
   .hero__links { gap: var(--space-4); }
   .hero__identity { padding: var(--space-6); }
 }
+.identity__work-auth { color: var(--color-text-secondary); font-size: .85rem; }

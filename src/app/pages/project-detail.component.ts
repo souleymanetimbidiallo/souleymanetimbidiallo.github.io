@@ -47,13 +47,14 @@ export class ProjectDetailComponent {
     });
   }
 
-  /** Project date (ISO yyyy-mm-dd in the data) formatted for the active language. */
+  /** Project date (ISO yyyy-mm-dd, or yyyy-mm when only the month is known) formatted for the active language. */
   get projectDate(): string {
     if (!this.project?.date) return '';
-    const date = new Date(`${this.project.date}T00:00:00Z`);
+    const monthOnly = this.project.date.length === 7;
+    const date = new Date(`${this.project.date}${monthOnly ? '-01' : ''}T00:00:00Z`);
     if (Number.isNaN(date.getTime())) return this.project.date;
     const locale = this.languageService.language() === 'en' ? 'en-US' : 'fr-FR';
-    return new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(date);
+    return new Intl.DateTimeFormat(locale, { ...(monthOnly ? {} : { day: 'numeric' }), month: 'long', year: 'numeric', timeZone: 'UTC' }).format(date);
   }
 
   get projectTitle(): string {
