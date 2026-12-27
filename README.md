@@ -51,6 +51,7 @@ Au quotidien : **Java / Spring Boot / Angular**, de l'API REST à l'interface. D
 - **Yiidein** : plateforme SaaS multi-domaines de prise de rendez-vous
 - **Guinea Roads** : application mobile pour le transport en commun (Flutter)
 - **Soodou Shop** : boutique high-tech en PHP natif, avec paiement Stripe et tableau de bord des ventes
+- **Timbi-Madina** : site patrimonial bilingue sur une sous-préfecture du Fouta-Djalon (Next.js)
 
 Archives : Gui-Plus, CitoyKaidi (premiers projets, 2019-2020).
 

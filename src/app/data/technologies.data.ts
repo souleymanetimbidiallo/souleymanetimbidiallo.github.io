@@ -53,6 +53,8 @@ export const TECHNOLOGIES: Technology[] = [
   { id: 'google-maps', label: 'Google Maps', category: 'library' },
   { id: 'stripe', label: 'Stripe', category: 'payment' },
   { id: 'chart-js', label: 'Chart.js', category: 'data-visualization' },
+  { id: 'gsap', label: 'GSAP', category: 'library' },
+  { id: 'playwright', label: 'Playwright', category: 'tool' },
 ];
 
 const TECHNOLOGY_BY_ID = new Map(TECHNOLOGIES.map((technology) => [technology.id, technology]));
