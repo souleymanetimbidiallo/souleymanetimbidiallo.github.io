@@ -1410,4 +1410,93 @@ export const PROJECTS: Project[] = [
       },
     },
   },
+  {
+    id: 'timbi-madina',
+    slug: 'timbi-madina',
+    legacySlugs: [],
+    previousNames: [],
+    title: {
+      fr: 'Timbi-Madina',
+      en: 'Timbi-Madina',
+    },
+    coverImage: 'assets/img/projects/timbi-madina/accueil.webp',
+    date: '2026-11',
+    context: 'personal',
+    projectType: 'media-platform',
+    portfolioFilter: 'web',
+    status: 'completed',
+    category: { fr: 'Site patrimonial', en: 'Heritage website' },
+    domains: [
+      { fr: 'Patrimoine', en: 'Heritage' },
+      { fr: 'Histoire locale', en: 'Local history' },
+    ],
+    currentTechnologies: ['next-js', 'react', 'typescript', 'tailwind-css', 'gsap', 'playwright', 'vercel'],
+    plannedTechnologies: [],
+    capabilities: [
+      { fr: 'Site bilingue français / anglais', en: 'Bilingual French / English site' },
+      { fr: 'Chronologie et récits sourcés', en: 'Sourced timeline and narratives' },
+      { fr: 'Répertoire des districts et secteurs', en: 'Directory of districts and sectors' },
+      { fr: 'Galerie photo créditée', en: 'Credited photo gallery' },
+    ],
+    featured: false,
+    demo: 'https://timbi-madina.com/fr',
+    description: {
+      fr: `Site bilingue consacré à Timbi-Madina, sous-préfecture de Pita au cœur du Fouta-Djalon, en Guinée : son territoire, son histoire, son patrimoine, ses personnalités et sa vie locale.`,
+      en: `Bilingual website about Timbi-Madina, a sub-prefecture of Pita in the heart of Fouta-Djalon, Guinea: its territory, history, heritage, notable people and local life.`,
+    },
+    cardSummary: {
+      fr: 'Site patrimonial bilingue en Next.js : histoire sourcée, districts, personnalités et galerie photo d’un territoire guinéen.',
+      en: 'Bilingual heritage website built with Next.js: sourced history, districts, notable people and photo gallery of a Guinean territory.',
+    },
+    role: {
+      fr: 'Conception et développement',
+      en: 'Design and development',
+    },
+    highlights: [
+      {
+        fr: 'Six rubriques en français et en anglais, avec des adresses traduites et un sélecteur de langue qui conserve la rubrique.',
+        en: 'Six sections in French and English, with translated URLs and a language switch that keeps the current section.',
+      },
+      {
+        fr: 'Mode lecture par défaut sur les pages documentaires : un interrupteur affiche les sources, et les informations à confirmer sont signalées.',
+        en: 'Reading mode by default on documentary pages: a switch reveals the sources, and information still to be confirmed is flagged.',
+      },
+      {
+        fr: 'Répertoire des 14 districts et 49 secteurs, accompagné d’une carte indicative.',
+        en: 'Directory of the 14 districts and 49 sectors, with an indicative map.',
+      },
+      {
+        fr: 'Animations qui respectent la préférence de mouvement réduit, et vidéo YouTube chargée uniquement à la demande.',
+        en: 'Animations that respect the reduced-motion preference, and a YouTube video loaded only on demand.',
+      },
+      {
+        fr: 'Référencement soigné (données structurées, sitemap, images de partage par rubrique) et parcours testés avec Playwright.',
+        en: 'Careful SEO (structured data, sitemap, per-section share images) and user journeys tested with Playwright.',
+      },
+    ],
+    gallery: [
+      'assets/img/projects/timbi-madina/accueil.webp',
+      'assets/img/projects/timbi-madina/decouvrir.webp',
+      'assets/img/projects/timbi-madina/histoire.webp',
+      'assets/img/projects/timbi-madina/galerie.webp',
+    ],
+    galleryCaptions: {
+      'assets/img/projects/timbi-madina/accueil.webp': {
+        fr: 'Accueil : entrée immersive sur les paysages de Timbi-Madina.',
+        en: 'Home page: an immersive opening on the landscapes of Timbi-Madina.',
+      },
+      'assets/img/projects/timbi-madina/decouvrir.webp': {
+        fr: 'Découvrir : carte indicative des 14 districts.',
+        en: 'Discover: indicative map of the 14 districts.',
+      },
+      'assets/img/projects/timbi-madina/histoire.webp': {
+        fr: 'Histoire : chronologie, avec l’interrupteur « Afficher les sources ».',
+        en: 'History: timeline, with the “Show sources” switch.',
+      },
+      'assets/img/projects/timbi-madina/galerie.webp': {
+        fr: 'Galerie : ouverture de la collection photographique, avec crédit et licence.',
+        en: 'Gallery: opening of the photo collection, with credit and licence.',
+      },
+    },
+  },
 ];
